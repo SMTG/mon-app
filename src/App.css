@@ -1,0 +1,30 @@
+.carte {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+.carte-titre {
+  color: #0b5d75;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background-color: #e63946;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  padding-left: 10px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
