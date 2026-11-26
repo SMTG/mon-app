@@ -22,6 +22,8 @@ import ListeTaches from "./ListeTaches";
 import CompteurTitre from "./CompteurTitre";
 import Chrono from "./Chrono";
 import TachesPersistantes from "./TachesPersistantes";
+import Fetch from "./Fetch";
+import ListeUtilisateurs from "./ListeUtilisateurs";
 
 function App() {
   const art = ["Savon", "Lait", "Sucre"];
@@ -75,8 +77,10 @@ function App() {
 
       <ListeTaches />  
       <CompteurTitre /> 
-      <Chrono /> */}
-      <TachesPersistantes />
+      <Chrono /> 
+      <TachesPersistantes /> 
+      <Fetch /> */}
+      <ListeUtilisateurs />
     </>
   );
 }
