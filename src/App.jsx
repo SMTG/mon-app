@@ -20,6 +20,8 @@ import Salutations from "./Salutations";
 import FormulaireProfil from "./FormulaireProfil";
 import ListeTaches from "./ListeTaches";
 import CompteurTitre from "./CompteurTitre";
+import Chrono from "./Chrono";
+import TachesPersistantes from "./TachesPersistantes";
 
 function App() {
   const art = ["Savon", "Lait", "Sucre"];
@@ -71,8 +73,10 @@ function App() {
       <Salutations /> 
       <FormulaireProfil />
 
-      <ListeTaches />  */}
-      <CompteurTitre />
+      <ListeTaches />  
+      <CompteurTitre /> 
+      <Chrono /> */}
+      <TachesPersistantes />
     </>
   );
 }
